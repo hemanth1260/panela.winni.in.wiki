@@ -1,0 +1,3 @@
+Subdomain take over tip from hackerone poc: 
+
+I will try answer your questions. I found and exploited the issue today. First I enumerated different subdomains for starbucks.com. Then I checked if these domains have a cname record pointing to azurewebsites.net. For every domain that matched I performed a DNS query for the CNAME record entry. If this returns a NXDOMAIN, the subdomain can usually be taken over and it is possible to register a domain that matches the NXDOMAIN CNAME entry. 
